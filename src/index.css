@@ -18,6 +18,11 @@
   body {
     font-family: 'Inter', system-ui, sans-serif;
     min-height: 100vh;
+    background-color: #020617;
+    color: #f8fafc;
+  }
+  a {
+    text-decoration: none;
   }
   ::-webkit-scrollbar { width: 5px; }
   ::-webkit-scrollbar-track { background: #0f172a; }
